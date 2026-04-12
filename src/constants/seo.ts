@@ -164,7 +164,7 @@ export const createBaseMetadata = (): Partial<Metadata> => ({
     default: `${PERSON.name} - ${PERSON.jobTitle}`,
     template: `%s | ${PERSON.alternateNames[0]}`
   },
-  description: `${PERSON.name} is a ${PERSON.location}-based ${PERSON.jobTitle.toLowerCase()} with ${PERSON.experience} of experience building AI-powered enterprise products, with a full-stack software engineering background.`,
+  description: `${PERSON.name} — ${PERSON.location}-based ${PERSON.jobTitle.toLowerCase()} building AI-powered enterprise products with a full-stack engineering background.`,
   keywords: BASE_KEYWORDS,
   authors: [{ name: PERSON.name, url: BASE_URL }],
   creator: PERSON.name,
@@ -211,7 +211,7 @@ export const createBaseMetadata = (): Partial<Metadata> => ({
 const PAGE_CONFIGS = {
   home: {
     title: `${PERSON.name} - Technical Product Manager`,
-    description: `Technical Product Manager in Singapore with ${PERSON.experience} experience building AI-powered enterprise products. Full-stack engineering background with expertise in product strategy, RAG systems, and 0-to-1 delivery.`,
+    description: `Technical Product Manager in Singapore building AI-powered enterprise products. Full-stack engineering background in product strategy, RAG systems, and 0-to-1 delivery.`,
     keywords: [PERSON.name, ...PERSON.alternateNames, 'technical product manager', 'AI product manager', 'product strategy', 'enterprise SaaS', '0-to-1 products', 'full-stack engineering', 'RAG systems'],
     path: '',
     structuredData: () => [
@@ -263,7 +263,7 @@ const PAGE_CONFIGS = {
   },
   about: {
     title: `About Me - My Story & What I Do`,
-    description: `From software engineer to Technical Product Manager - ${PERSON.experience} building products across national platforms, enterprise AI, and 0-to-1 delivery. The engineering didn't stop, the scope expanded.`,
+    description: `From software engineer to Technical Product Manager. ${PERSON.experience} building products across national platforms, enterprise AI, and 0-to-1 delivery.`,
     keywords: [PERSON.name, ...PERSON.alternateNames, 'about', 'experience', 'skills', 'career', 'product manager background', 'engineer to PM', 'AI product leadership'],
     path: 'about',
     structuredData: () => [
@@ -307,7 +307,7 @@ const PAGE_CONFIGS = {
   },
   projects: {
     title: `Projects - Products I've Built & Shipped`,
-    description: `From AI enterprise platforms to solo-founded apps - explore products I've led, built, and shipped. Showcasing product strategy, full-stack engineering, and end-to-end delivery.`,
+    description: `From AI enterprise platforms to solo-founded apps. Products I've led, built, and shipped across product strategy, engineering, and end-to-end delivery.`,
     keywords: [PERSON.name, ...PERSON.alternateNames, 'projects', 'portfolio', 'AI products', 'enterprise platforms', 'product delivery', 'full-stack projects', 'shipped products'],
     path: 'projects',
     structuredData: () => ({
@@ -343,8 +343,8 @@ const PAGE_CONFIGS = {
     })
   },
   gallery: {
-    title: `PhotographyGallery - Photos From My Travels`,
-    description: `Travel photography collection featuring authentic moments from around the world. Street portraits, candid scenes, and cultural photography from Singapore, Japan, Italy, China, and beyond.`,
+    title: `Photography Gallery - Photos From My Travels`,
+    description: `Travel photography capturing authentic moments from around the world. Street portraits, candid scenes, and cultural photography from Singapore, Japan, and beyond.`,
     keywords: [PERSON.name, 'photography', 'travel', 'gallery', 'travel photography', 'street photography', 'cultural photography', 'authentic moments', 'world photography', 'travel photos'],
     path: 'gallery',
     structuredData: () => ({
@@ -383,7 +383,7 @@ const PAGE_CONFIGS = {
   },
   resume: {
     title: `Resume - My Work & Experience`,
-    description: `Technical Product Manager with ${PERSON.experience} spanning software engineering, AI product development, and national-scale platform delivery. Full-stack background meets product leadership.`,
+    description: `Technical Product Manager with ${PERSON.experience} spanning software engineering, AI product development, and national-scale platform delivery.`,
     keywords: [PERSON.name, ...PERSON.alternateNames, 'resume', 'cv', 'product manager resume', 'technical PM', 'AI product manager', 'enterprise experience', 'product leadership'],
     path: 'resume',
     structuredData: () => [

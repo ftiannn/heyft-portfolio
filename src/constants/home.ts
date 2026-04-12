@@ -1,9 +1,8 @@
 export const typewriterStrings = [
-  "I am passionate about solving real world problems",
-  "I create user-friendly interfaces",
-  "I translate ambiguous goals into features",
-  "I build scalable web applications",
-  "I love learning new technologies"
+  "I write the roadmap. I also read the PRs.",
+  "From 1.6M-user platforms to enterprise AI",
+  "Technical enough to build it. PM enough to know when not to.",
+  "Shipped national platforms. Then an AI startup.",
 ]
 
 export const typewriterOptions = {

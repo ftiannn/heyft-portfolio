@@ -8,9 +8,7 @@ export type ProjectCategory =
   | "Featured"
   | "Professional"
   | "Learning"
-  | "Fun"
-  | "Coming Soon"
-  | "Needs Love";
+  | "Fun";
 
 export type ProjectStatus =
   | "Live"
@@ -20,7 +18,7 @@ export type ProjectStatus =
   | "Needs Revamp"
   | "Planning";
 
-export type ProjectComplexity = "Simple" | "Moderate" | "Complex";
+export type ProjectComplexity = "Simple" | "Moderate" | "Complex" | "Enterprise";
 export type ProjectImpact = "Learning" | "Personal" | "Professional" | "Production";
 
 export interface Project {

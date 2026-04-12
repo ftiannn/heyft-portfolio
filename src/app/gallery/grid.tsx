@@ -20,9 +20,10 @@ const Grid: React.FC<GridProps> = ({ photoLayout, setActivePhoto }) => (
                         key={photo.id}
                         className="break-inside-avoid mb-6 group"
                     >
-                        <div
+                        <button
                             onClick={() => setActivePhoto(photo)}
-                            className="glass-card overflow-hidden hover:shadow-2xl transition-all duration-700 hover:scale-[1.02] relative cursor-zoom-in"
+                            className="gallery-card overflow-hidden hover:shadow-2xl transition-all duration-700 hover:scale-[1.02] relative cursor-zoom-in w-full text-left"
+                            aria-label={`View photo: ${photo.title}`}
                         >
                             <div className="relative w-full">
                                 <Image
@@ -30,8 +31,10 @@ const Grid: React.FC<GridProps> = ({ photoLayout, setActivePhoto }) => (
                                     alt={photo.title}
                                     width={photo.layout.width}
                                     height={photo.layout.minHeight}
+                                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw"
+                                    priority={index === 0}
+                                    loading={index === 0 ? undefined : index < 8 ? 'eager' : 'lazy'}
                                     className="w-full h-auto rounded-xl group-hover:scale-105 transition-transform duration-1000"
-                                    loading={index < 8 ? 'eager' : 'lazy'}
                                     style={{
                                         minHeight: `${photo.layout.minHeight}px`,
                                         objectFit: 'cover'
@@ -43,7 +46,7 @@ const Grid: React.FC<GridProps> = ({ photoLayout, setActivePhoto }) => (
                                 </div>
                                 <div className="absolute top-0 left-0 w-0 h-0 border-l-[30px] border-t-[30px] border-l-primary-pink/20 border-t-transparent opacity-0 group-hover:opacity-100 transition-all duration-500" />
                             </div>
-                        </div>
+                        </button>
                     </div>
                 ))}
             </div>

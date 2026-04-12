@@ -1,105 +1,83 @@
-import { NavigationSection } from "@/app/components";
-import { DrivingPrinciple, PersonalInterest, ProfessionalExperience, QuickFact, SkillCategory } from "@/types/about.type";
-import { Rocket, Users, Lightbulb, Camera, Globe, Music, Book, Home, Briefcase, Heart, Sparkles, Target } from "lucide-react";
-
-const aboutSections: NavigationSection[] = [
-    { id: 'hero', label: 'Introduction', icon: Home },
-    { id: 'journey', label: 'Career Journey', icon: Briefcase },
-    { id: 'skills', label: 'Skills & Expertise', icon: Target },
-    { id: 'principles', label: 'Driving Principles', icon: Sparkles },
-    { id: 'beyond', label: 'Beyond Code', icon: Heart },
-];
-
-const quickFacts: QuickFact[] = [
-    { icon: "💻", text: "7+ years in full-stack development" },
-    { icon: "👨‍💻", text: "Currently freelancing and building personal projects" },
-    { icon: "🎨", text: "Advocate for clean, responsive, and accessible UIs" },
-    { icon: "📸", text: "Travel photography is my passion" },
-    { icon: "🗣️", text: "Learning Korean & Spanish — one drama or dish at a time" },
-    { icon: "☕", text: "Flat white + Latte. I love good coffees" },
-    { icon: "📚", text: "Always learning — currently diving into AWS, DevOps, and LLMs" },
-    { icon: "💡", text: "Love building tech that truly helps people" }
-];
+import { CapabilityTier, Credential, DrivingPrinciple, PersonalInterest, ProfessionalExperience } from "@/types/about.type";
+import { Users, Lightbulb, Camera, Globe, Music, Book, Wrench } from "lucide-react";
 
 const professionalJourney: ProfessionalExperience[] = [
     {
-        period: "2025 – Present",
-        title: "Independent Developer",
-        company: "Freelance & Personal Projects",
-        type: "Freelance",
+        period: "Aug 2025 – Present",
+        title: "Technical Product Manager",
+        company: "PrimusTech",
+        type: "Product Leadership",
         description:
-            "Stepping back to reflect on my goals and sharpen my skills. Currently building end-to-end applications and working on freelance projects. I am also picking up AWS, DevOps, and LLM applications during my downtime.",
+            "First product hire at an early-stage AI startup. Set up the product function from scratch and led AiBE, an AI building intelligence platform, from pitch deck to production in 5 months.",
         achievements: [
-            "Designed and built Habitly, a gamified habit tracker (React, Node.js, AWS, Terraform)",
-            "Delivered responsive freelance landing pages using React and Tailwind CSS",
-            "Explored AI agents and cloud-native tooling as part of AWS certification prep",
-            "Maintained an active GitHub with cloud infrastructure demos and technical write-ups"
+            "Shipped three product tiers in 5 months for enterprise facility management",
+            "Product traction contributed to SGD 5M in strategic investment. Team finalist for DAITA Awards 2026",
+            "Designed the AI workflows: document ingestion, RAG-powered Q&A with citations, generative reporting",
+            "Set up the product operating model: PRD templates, sprint intake, delivery playbooks, governance",
+            "Managed scope across enterprise clients with competing priorities",
+            "Coordinated across engineering, AI, customer success, UX, sales and marketing teams"
         ],
         technologies: [
-            "React", "Node.js", "Tailwind", "Capacitor", "PostgreSQL",
-            "Prisma", "Terraform", "AWS", "OpenAI"
+            "RAG Systems", "LLM APIs", "Vector Databases", "React", "Node.js",
+            "PostgreSQL", "Google Cloud Platform", "Figma", "Notion"
         ],
         color: "from-primary-pink to-accent-blue",
         icon: "🚀",
-        mood: "Exploration & Growth"
+        mood: "Product Leadership & AI"
     },
     {
         period: "2019 – 2024",
-        title: "Software Engineer",
+        title: "Software Engineer → Product Delivery",
         company: "GovTech Singapore",
-        type: "Full Stack",
+        type: "National Platforms",
         description: [
-            "Worked across multiple national platforms — spanning full-stack development, Business Intelligence solutions, DevOps automation, and stakeholder engagement:",
-            "• Built and maintained features in a microservices-based system using Vue.js, Node.js, and Java. Supported test automation, CI/CD pipelines, and production issue resolution.",
-            "• Developed SQL queries and Power BI dashboards to help internal teams generate monthly and quarterly reports independently.",
-            "• Built backend APIs (NestJS, AWS, PostgreSQL) for a public-facing platform and contributed to client onboarding workflows and support communication."
+            "Five years shaping two national platforms used by millions of Singaporeans. I took on requirement discovery, stakeholder alignment, and delivery ownership alongside the engineering - and built delivery frameworks that were adopted across 5+ teams.",
+            "At MOM, I ran requirement discovery for Singapore's WorkPass system, used by 1.6M+ pass holders daily. I led the first pilot feature team. The delivery workflows we built were adopted by 5+ other teams.",
+            "I also delivered AccessCode, a COVID-19 dormitory dashboard for 300K+ workers, in 4 months (GovTech Impact Award 2020). Launched the GovWallet pilot in 4 weeks - 2.8K users, ~60% redemption rate."
         ],
         achievements: [
-            "Contributed end-to-end to frontend and backend development across several internal systems",
-            "Streamlined internal reporting by building intuitive Power BI dashboards from raw data",
-            "Supported CI/CD setup and QA processes using GitLab CI, GoCD, and Cucumber",
-            "Collaborated with BAs and stakeholders to refine technical stories and implementation details",
-            "Handled technical support duties and coordinated fixes for real-world production issues"
+            "Ran requirement discovery and delivery for WorkPass (1.6M+ daily users). Part of team that won Service Design Award 2024",
+            "Led the first pilot feature team. Our delivery workflows became the standard across 5+ teams",
+            "Shipped AccessCode COVID-19 dashboard in 4 months for 300K+ foreign workers. Team won GovTech Impact Award 2020",
+            "Launched GovWallet pilot in 4 weeks. 2.8K+ users, ~70% engagement. Part of suite that won One Public Service Award 2025",
+            "Translated policy and agency requirements into technical specs for engineering"
         ],
         technologies: [
-            "Vue.js", "Node.js", "NestJS", "PostgreSQL", "Power BI",
-            "Terraform", "AWS", "Jest", "GitLab CI"
+            "Vue.js", "React", "Node.js", "NestJS", "PostgreSQL", "GraphQL",
+            "Power BI", "Terraform", "AWS", "Microservices"
         ],
         color: "from-secondary-teal to-green-500",
         icon: "🏛️",
-        mood: "Versatile Contributor"
+        mood: "National Impact"
     },
     {
         period: "2018 – 2019",
         title: "Programmer Analyst",
-        company: "BNP Paribas (via Cognizant)",
+        company: "BNP Paribas Wealth Management (via Cognizant)",
         type: "Early Career",
         description:
-            "Worked on a legacy platform modernization project in a corporate banking environment. Focused on frontend migration and gained exposure to Java-based backend architecture.",
+            "Joined via Cognizant to work on BNP Paribas's Wealth Management platform. Regulated environment with strict compliance requirements. I led the frontend migration from legacy JSP to Angular.",
         achievements: [
-            "Led Angular 2.0 migration from legacy JSP platform",
-            "Successfully delivered working MVP within project timeline",
-            "Completed comprehensive Cognizant Java/J2EE training program",
-            "Worked with cross-functional teams in an enterprise environment"
+            "Led the Angular 2.0 frontend migration from legacy JSP for the Wealth Management division",
+            "Delivered the MVP on schedule in a regulated banking environment",
+            "Learned to ship within compliance, legal review, and change management processes"
         ],
         technologies: ["Angular", "Java", "Spring", "JSP"],
         color: "from-amber-500 to-orange-500",
         icon: "🏦",
-        mood: "Learning & Delivering"
+        mood: "Enterprise Foundations"
     },
     {
         period: "2017",
-        title: "Software Intern",
+        title: "Software Engineering Intern",
         company: "Apple Singapore",
         type: "Early Career",
         description:
-            "Joined the supply chain tools team to automate internal reporting workflows. Focused on scripting, process improvement, and dashboard templating.",
-
+            "Joined Apple's supply chain tools team as an intern. Built automation scripts and KPI dashboards that saved the team 20+ hours a week.",
         achievements: [
-            "Automated weekly reporting tasks using AppleScript, JavaScript, and Excel macros",
-            "Created reusable dashboard templates to simplify manual workflows",
-            "Reduced internal reporting effort by over 20 hours per week",
-            "Gained first exposure to tech development within a global enterprise"
+            "Automated weekly reporting with AppleScript, JavaScript, and Excel macros",
+            "Built supply-demand KPI dashboards for the supply chain team",
+            "Saved 20+ hours per week in internal reporting effort"
         ],
         technologies: ["AppleScript", "JavaScript", "Excel VBA"],
         color: "from-gray-500 to-slate-500",
@@ -108,56 +86,88 @@ const professionalJourney: ProfessionalExperience[] = [
     }
 ];
 
-const skillCategories: SkillCategory[] = [
+const capabilityTiers: CapabilityTier[] = [
     {
-        title: "Technical Skills",
-        icon: Rocket,
+        title: "Product",
+        icon: Users,
         color: "text-primary-pink",
         bgColor: "bg-pink-50 dark:bg-pink-900/20",
-        skills: [
-            { name: "Full-Stack Architecture", level: 90, description: "End-to-end ownership across frontend, backend, and database layers." },
-            {
-                name: "React & Next.js", level: 85, description: "Builds performant, accessible interfaces that bring product visions to life."
-            },
-            {
-                name: "Node.js & APIs", level: 85, description: "Delivers robust service layers with reliability and maintainability top of mind.",
-            },
-            {
-                name: "AWS & DevOps", level: 75, description: "Hands-on with AWS core services, Terraform, and CI/CD—enabling streamlined deployment pipelines."
-            }
+        capabilities: [
+            "0→1 product development",
+            "Product function setup",
+            "Enterprise product design",
+            "Roadmap and prioritisation",
         ]
     },
     {
-        title: "Product Focus",
-        icon: Users,
+        title: "Delivery",
+        icon: Lightbulb,
         color: "text-accent-blue",
         bgColor: "bg-blue-50 dark:bg-blue-900/20",
-        skills: [
-            { name: "Cross-Team Collaboration", level: 85, description: "Extensive collaboration with QA, BAs, designers, and infrastructure teams to ship products." },
-            { name: "Product Thinking", level: 80, description: "Driving high-impact feature development in alignment with product vision and goals." },
-            { name: "Stakeholder Communication", level: 85, description: "Bridging the gap and navigating ambiguity between technical and business stakeholders." },
-            { name: "Documentation & Handoff", level: 80, description: "Clear documentation of work for greater clarity and ease of collaboration." }
+        capabilities: [
+            "Requirement discovery",
+            "Stakeholder alignment",
+            "Delivery frameworks",
+            "User research and prototyping",
         ]
     },
     {
-        title: "Problem-Solving",
-        icon: Lightbulb,
+        title: "Technical",
+        icon: Wrench,
         color: "text-secondary-teal",
         bgColor: "bg-teal-50 dark:bg-teal-900/20",
-        skills: [
-            { name: "System Design", level: 75, description: "Understanding core patterns and trade-offs; currently improving depth and clarity." },
-            { name: "Performance Debugging", level: 75, description: "Troubleshooting issues to ensure stability across the stack." },
-            { name: "UX Awareness", level: 70, description: "Advocates for intuitive user experience in building clean interfaces." },
-            { name: "Creative Integration", level: 80, description: "Combining tools and features in thoughtful and engaging ways." }
+        capabilities: [
+            "React, Node.js, TypeScript, Python",
+            "AWS, GCP, PostgreSQL, Terraform",
+            "Figma, Notion, Jira, Linear",
         ]
     }
+];
+
+const credentials: Credential[] = [
+    { title: "Google Project Management Certificate", issuer: "Google / Coursera" },
+    { title: "Google UX Design Certificate", issuer: "Google / Coursera" },
+    { title: "Certified ScrumMaster (CSM)", issuer: "Scrum Alliance" },
+    { title: "Advanced Certified Scrum Developer (CSD)", issuer: "Scrum Alliance" },
+];
+
+const education = {
+    degree: "BEng Information Engineering and Media",
+    school: "Nanyang Technological University (NTU), Singapore"
+};
+
+const awards = [
+    {
+        title: "DAITA Awards 2026 - Finalist",
+        issuer: "Design AI and Tech Awards",
+        description: "AiBE selected as finalist. Featured in Business Times.",
+        project: "AiBE - AI Building Intelligence Platform (team)"
+    },
+    {
+        title: "One Public Service Award 2025",
+        issuer: "Public Service Division, Singapore",
+        description: "GovWallet Suite recognised for cross-agency impact in government digital services.",
+        project: "GovWallet, GovTech (team)"
+    },
+    {
+        title: "Service Design Award 2024 - Winner",
+        issuer: "Service Design Award",
+        description: "MOM WorkPass Integrated Network System (WINS) recognised for service design excellence.",
+        project: "MOM WINS, GovTech (team)"
+    },
+    {
+        title: "GovTech Impact Award 2020",
+        issuer: "Government Technology Agency of Singapore",
+        description: "AccessCode COVID-19 dormitory dashboard for 300,000+ foreign workers, delivered in 4 months.",
+        project: "AccessCode, GovTech (team)"
+    },
 ];
 
 
 const personalInterests: PersonalInterest[] = [
     {
         icon: Camera,
-        title: "Photography Gallery",
+        title: "Photography",
         description: "Capturing moments that make me pause",
         color: "#ec4899",
         details: "I take photos of the places I visit, the people I meet, and the moments that make me stop and think. It's my way of slowing down and appreciating the world.",
@@ -178,7 +188,7 @@ const personalInterests: PersonalInterest[] = [
     },
     {
         icon: Music,
-        title: "Music Playlist",
+        title: "Music",
         description: "A soundtrack for slowing down",
         color: "#f59e0b",
         details: "A collection of songs that help me unwind, reflect, and find calm in the chaos. It's a mix of genres that resonate with my mood.",
@@ -195,52 +205,70 @@ const personalInterests: PersonalInterest[] = [
     },
     {
         icon: Globe,
-        title: "Language Learning",
+        title: "Languages",
         description: "Just to show off my duolingo streak for Spanish and Korean",
         color: "#3b82f6",
         details:
-            "I can order food in both languages, but still working on grammar and conversation skills. Maybe one day I'll take the certification tests!",
+            "Can order food in both. Working on the rest.",
         link: "https://invite.duolingo.com/BDHTZTB5CWWKTB5WTEFBHUJQOY"
     },
-    {
-        icon: Sparkles,
-        title: "✨ Side Quests",
-        description: "I am always a work in progress - always learning, always playing.",
-        details: "Drawing, guitar, gym, design—where I get to just play.",
-        color: "#a855f7",
-        link: null
-    }
+
 ];
 
 
 const drivingPrinciples: DrivingPrinciple[] = [
     {
         icon: "🎯",
-        title: "Purpose-Driven Technology",
-        description: "Build with intentions to solve real problems and create genuine impact."
+        title: "If the product doesn't work, nothing else matters",
+        description: "You see it in the numbers and you hear it from the users. A good pitch can't save a product that fails both."
     },
     {
-        icon: "🌉",
-        title: "Bridge Builder",
-        description: "Connecting technical complexity with business needs with clarity and empathy."
+        icon: "🔧",
+        title: "Technical depth makes for better product calls",
+        description: "Knowing how something is built changes what you choose to build."
     },
     {
-        icon: "📈",
-        title: "Growth Through Challenge",
-        description: "Strong believer that growth happens when we lean into hard problems."
+        icon: "🧩",
+        title: "Most hard problems are unclear problems",
+        description: "Clarity is usually faster than effort. Once you can see how the pieces fit, the next move tends to become obvious."
     },
     {
-        icon: "✨",
-        title: "Simplicity > Complexity",
-        description: "Great experiences feel simple because someone handled the complexity with care. I aim to be that someone."
+        icon: "🤝",
+        title: "You can't work closely with people whose world you don't understand",
+        description: "Every function carries different pressures and incentives. Taking the time to learn them is what gets a team moving in the same direction."
     }
 ];
 
+const storyBeats = [
+    {
+        year: "2014 – 17",
+        text: "BEng Information Engineering & Media at NTU Singapore. Mixed engineering, design, and tech."
+    },
+    {
+        year: "2017",
+        text: "Apple Singapore. Built automation scripts and KPI dashboards for the supply chain tools team. Cut about 20 hours a week of manual reporting."
+    },
+    {
+        year: "2018 – 19",
+        text: "BNP Paribas Wealth Management (via Cognizant). Led the frontend migration from legacy JSP to Angular for the Wealth Management division. Shipped the MVP on schedule in a regulated banking environment."
+    },
+    {
+        year: "2019 – 24",
+        text: "GovTech Singapore. Five years across WorkPass (1.6M+ daily users), AccessCode (COVID-19 dashboard for 300K+ workers, shipped in 4 months), and GovWallet (pilot launched in 4 weeks). Moved from engineering into requirements, delivery, and stakeholder alignment. Teams won Service Design Award 2024, GovTech Impact Award 2020, and One Public Service Award 2025."
+    },
+    {
+        year: "2025 –",
+        text: "First product hire at an early-stage AI startup. Set up the product function from scratch, shipped three product tiers in 5 months. Team finalist for DAITA Awards 2026, featured in Business Times."
+    },
+];
+
 export {
-    aboutSections,
-    quickFacts,
     professionalJourney,
-    skillCategories,
+    capabilityTiers,
+    credentials,
+    education,
+    awards,
     personalInterests,
-    drivingPrinciples
+    drivingPrinciples,
+    storyBeats,
 }

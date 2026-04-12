@@ -111,7 +111,7 @@ export function PageTransition({ children }: Readonly<PageTransitionProps>) {
                 initial="initial"
                 animate="in"
                 exit="out"
-                variants={variants}
+                variants={variants as never}
                 className="relative min-h-screen"
             >
                 {children}

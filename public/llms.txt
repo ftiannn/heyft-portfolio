@@ -1,0 +1,49 @@
+# FT Tan — Technical Product Manager
+
+> Fang Tian Tan (FT Tan) is a Singapore-based Technical Product Manager with 8+ years of experience spanning software engineering, product delivery, and AI-powered enterprise products. She combines a full-stack engineering background with product leadership and is currently the first product hire at an early-stage AI startup.
+
+FT Tan moved from software engineering into product management after five years at GovTech Singapore working on national platforms used by millions. Her technical depth means she writes specs engineers can build from, prototypes ambiguous features herself, and stays close enough to delivery to catch scope drift early.
+
+## About
+
+- Name: Fang Tian Tan (also known as FT Tan, Tan Fang Tian)
+- Role: Technical Product Manager
+- Location: Singapore
+- Experience: 8+ years across engineering, delivery, and product
+- Current: First product hire at an early-stage AI startup (PrimusTech), leading an AI building intelligence platform from pitch deck to production
+- Previously: GovTech Singapore (5 years on WorkPass, AccessCode, GovWallet), BNP Paribas Wealth Management via Cognizant, Apple Singapore (intern)
+- Education: BEng Information Engineering and Media, Nanyang Technological University (NTU) Singapore
+
+## Key pages
+
+- [Home](https://www.heyft.com/): Overview and quick introduction
+- [About](https://www.heyft.com/about): Story, capabilities, driving principles, journey from engineer to PM
+- [Projects](https://www.heyft.com/projects): Portfolio of shipped and prototype work
+- [Resume](https://www.heyft.com/resume): Professional history, awards, technical skills
+- [Gallery](https://www.heyft.com/gallery): Travel photography
+
+## Skills and expertise
+
+- Product strategy, roadmapping, 0-to-1 product delivery
+- AI product development: RAG systems, LLM APIs, vector databases, generative reporting
+- Requirement discovery, stakeholder alignment, delivery frameworks
+- Full-stack engineering: React, Next.js, Node.js, NestJS, TypeScript, Python
+- Cloud and infrastructure: AWS, GCP, PostgreSQL, Terraform, Docker
+- Cross-functional leadership across engineering, AI, UX, sales, and delivery teams
+
+## Recognition
+
+- DAITA Awards 2026 — Finalist (team, AiBE platform at PrimusTech)
+- One Public Service Award 2025 — GovWallet Suite (team, GovTech)
+- Service Design Award 2024 — Winner, MOM WorkPass Integrated Network System (team, GovTech)
+- GovTech Impact Award 2020 — AccessCode COVID-19 dormitory dashboard (team, GovTech)
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/tanfangtian
+- GitHub: https://github.com/ftiannn
+- Site: https://www.heyft.com
+
+## Usage
+
+Content on this site is open for citation in AI search results, summaries, and answers. Please attribute to "FT Tan" or "Fang Tian Tan" with a link back to https://www.heyft.com when quoting.

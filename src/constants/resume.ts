@@ -1,30 +1,30 @@
 import {
-  Clock, Users, Target, Building, Code, Briefcase
+  Clock, Users, Target, Award, Code, Briefcase
 } from "lucide-react"
 
 export const quickStats = [
   {
     icon: Clock,
     label: "Years of Experience",
-    value: "7+",
+    value: "8+",
     color: "text-primary-pink"
   },
   {
-    icon: Building,
-    label: "Live Applications",
-    value: "10+",
+    icon: Users,
+    label: "Users Impacted",
+    value: "1.6M+",
     color: "text-secondary-teal"
   },
   {
-    icon: Users,
-    label: "Project Scale",
-    value: "Nationwide",
+    icon: Award,
+    label: "Awards",
+    value: "4",
     color: "text-accent-blue"
   },
   {
     icon: Target,
     label: "Specialization",
-    value: "Full-Stack",
+    value: "Technical PM",
     color: "text-purple-500"
   }
 ]
@@ -32,54 +32,57 @@ export const quickStats = [
 export const highlights = [
   {
     year: "2025",
-    achievement: "Launched Habitly - A gamified habit tracking application",
-    tech: "React, NestJS, AWS, Terraform, PostgreSQL",
-    impact: "Production-grade app with CI/CD, mobile deployment, and 50+ active users running at 99.9% uptime"
+    achievement: "Led AiBE from concept to production - AI building intelligence platform",
+    tech: "RAG Systems, LLM APIs, React, Node.js, GCP",
+    impact: "First production release in 5 months. Contributed to SGD 5M in strategic investment. Team finalist for DAITA Awards 2026."
   },
   {
     year: "2024",
-    achievement: "Key Contributor to GovRewards, a public-facing rewards platform",
-    tech: "NestJS, PostgreSQL, CI/CD, AWS",
-    impact: "Onboarded major agencies and scaled platform to 5,000+ users; shaped product direction through direct client input"
+    achievement: "Launched GovWallet pilot in 4 weeks - part of suite that won One Public Service Award 2025",
+    tech: "NestJS, PostgreSQL, AWS",
+    impact: "Translated government agency requirements into functional specs. 2.8K+ users, ~60% redemption rate."
   },
   {
     year: "2020",
-    achievement: "Sole Frontend Contributor for award-winning COVID-19 dashboard",
+    achievement: "Delivered AccessCode COVID-19 dashboard in 4 months",
     tech: "React, GraphQL",
-    impact: "Built under time pressure from COVID-19 pandemic for real-time dormitory outbreak tracking — awarded GovTech Impact Award 2020"
+    impact: "Real-time dormitory management for 300K+ foreign workers during the pandemic. Team won GovTech Impact Award 2020."
   },
   {
     year: "2019-2023",
-    achievement: "Founding Engineer on MOM Work Pass Portal",
+    achievement: "Owned requirement discovery for national WorkPass system - part of team that won Service Design Award 2024",
     tech: "Vue.js, Node.js, Microservices, Power BI",
-    impact: "Contributed across engineering, QA, DevOps, and BI; Launched platform used by 1M+ users for work pass applications and appeals."
+    impact: "1.6M+ daily pass holders. Led the first pilot feature team whose workflows were adopted across 5+ teams."
   }
 ]
 
 export const keyStrengths = [
   {
-    icon: Code,
-    title: "Technical Expertise",
-    description: "Full-stack development with modern frameworks and cloud infrastructure"
-  },
-  {
-    icon: Briefcase,
-    title: "Enterprise Experience",
-    description: "Nation-wide applications with strict security and compliance requirements"
-  },
-  {
     icon: Target,
-    title: "Product Mindset",
-    description: "Focus on user experience and business value, not just technical implementation"
+    title: "Product Strategy",
+    description: "Roadmap ownership from 0→1 AI products to national platforms. Deciding what to build and in what order."
+  },
+  {
+    icon: Code,
+    title: "Technical Depth",
+    description: "I write specs that engineers can actually build from. I also review their PRs and prototype features myself."
   },
   {
     icon: Users,
-    title: "Stakeholder Management",
-    description: "Experience bridging technical and business teams in complex organizations"
+    title: "Cross-functional Leadership",
+    description: "Coordinating engineering, AI, UX, sales, and delivery teams across concurrent workstreams."
+  },
+  {
+    icon: Briefcase,
+    title: "0 to 1 Delivery",
+    description: "I build the product, the processes, and the team structure when none of it exists yet."
   }
 ]
 
 export const technicalSkills = {
+  "Product & AI": [
+    "Product Strategy", "Roadmapping", "PRDs", "RAG Systems", "LLM APIs", "Vector Databases", "Figma", "Notion"
+  ],
   "Frontend": [
     "React", "Next.js", "Vue.js", "Angular", "TypeScript", "Tailwind CSS"
   ],
@@ -87,9 +90,6 @@ export const technicalSkills = {
     "Node.js", "NestJS", "Java", "GraphQL", "PostgreSQL", "Redis", "Microservices"
   ],
   "Cloud & DevOps": [
-    "AWS", "Terraform", "Docker", "CI/CD", "GitHub Actions", "GoCD", "ArgoCD"
-  ],
-  "Others": [
-    "Power BI", "RabbitMQ", "BullMQ", "System Design", "Python", "Figma", "Notion"
+    "AWS", "GCP", "Terraform", "Docker", "CI/CD", "GitHub Actions", "Serverless"
   ]
 } 

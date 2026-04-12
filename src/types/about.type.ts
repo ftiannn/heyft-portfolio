@@ -1,10 +1,5 @@
 import { LucideIcon } from "lucide-react";
 
-export interface QuickFact {
-  icon: string;
-  text: string;
-}
-
 export interface ProfessionalExperience {
   period: string;
   title: string;
@@ -41,6 +36,19 @@ export interface PersonalInterest {
   link: string | null;
   preview?: string[];
   embed?: string;
+}
+
+export interface CapabilityTier {
+  title: string;
+  icon: LucideIcon;
+  color: string;
+  bgColor: string;
+  capabilities: string[];
+}
+
+export interface Credential {
+  title: string;
+  issuer: string;
 }
 
 export interface DrivingPrinciple {

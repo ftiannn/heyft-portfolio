@@ -13,26 +13,58 @@
 }
 
 @layer components {
+  /* ─── Buttons ───────────────────────────────────────────────────────────── */
+
+  /* Primary CTA: confident solid pink - not a gradient wash.
+     The single accent colour on the page so it always pops. */
   .btn-primary {
-    @apply bg-gradient-primary text-white font-semibold py-3 px-6 rounded-lg 
-           hover:scale-105 transition-transform duration-200 shadow-pink;
+    @apply bg-primary-pink text-white font-semibold py-3 px-6 rounded-full
+           hover:bg-pink-600 active:scale-95
+           transition-all duration-200 shadow-pink
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-pink focus-visible:ring-offset-2;
   }
 
+  /* Secondary: ghost-style - light border, no fill by default.
+     Fills on hover so the interaction is satisfying without competing with primary. */
   .btn-secondary {
-    @apply border-2 border-secondary-teal text-secondary-teal font-semibold 
-           py-3 px-6 rounded-lg hover:bg-secondary-teal hover:text-white 
-           transition-all duration-200;
+    @apply border border-secondary-teal/60 text-secondary-teal font-semibold
+           py-3 px-6 rounded-full
+           hover:bg-secondary-teal/10 hover:border-secondary-teal
+           active:scale-95
+           transition-all duration-200
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary-teal focus-visible:ring-offset-2;
   }
 
+  /* ─── Cards ─────────────────────────────────────────────────────────────── */
+
+  /* Standard card: clean, minimal lift on hover.
+     Removed translate-y - prefer the shadow delta to signal interactivity
+     without creating layout jank on dense grids. */
   .card {
-    @apply bg-white dark:bg-navy-800/50 p-6 rounded-xl border border-pink-100 
-           dark:border-pink-500/20 shadow-soft hover:shadow-medium 
-           transition-all duration-300 hover:-translate-y-1;
+    @apply bg-white dark:bg-navy-800/60 p-6 rounded-2xl
+           border border-gray-100 dark:border-white/5
+           shadow-soft hover:shadow-medium
+           transition-all duration-300;
   }
 
+  /* Elevated glass card: for stats, credentials, anything that needs air.
+     More prominent blur, visible light-edge border. */
+  .glass-card {
+    @apply bg-white/80 dark:bg-slate-800/70
+           backdrop-blur-md
+           border border-white/40 dark:border-white/10
+           rounded-2xl shadow-glass;
+  }
+
+  /* ─── Typography helpers ─────────────────────────────────────────────────── */
+
+  /* gradient-text is intentionally limited to the home page h1.
+     All other headings use solid text-dark-navy / text-white. */
   .gradient-text {
     @apply bg-gradient-hero bg-clip-text text-transparent;
   }
+
+  /* ─── Layout ─────────────────────────────────────────────────────────────── */
 
   .section-padding {
     @apply py-16 lg:py-24;
@@ -41,6 +73,74 @@
   .container-custom {
     @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
   }
+
+  /* ─── Section label - small all-caps eyebrow text ─────────────────────── */
+  /* font-mono + tracking-[0.2em] is the dominant pattern across all pages.  */
+  /* No bottom margin baked in — always set it at the usage site.            */
+  .section-label {
+    @apply text-xs font-mono tracking-[0.2em] uppercase text-primary-pink-accessible dark:text-primary-pink;
+  }
+
+  /* ─── Tech stack pills ───────────────────────────────────────────────── */
+
+  /* Pink tint — featured / shipped project cards */
+  .tech-pill-pink {
+    @apply px-2.5 py-1 bg-pink-50 dark:bg-navy-800 text-primary-pink
+           text-xs rounded-full border border-pink-100 dark:border-pink-500/20;
+  }
+
+  /* Neutral — modals, skills tables, anything on a light card bg */
+  .tech-pill {
+    @apply px-2.5 py-1 bg-gray-100
+           text-text-gray dark:text-gray-300
+           text-xs rounded-full border border-gray-200 dark:border-white/10;
+  }
+
+  /* Compact — playground cards (less visual weight than featured) */
+  .tech-pill-sm {
+    @apply px-2 py-0.5 bg-gray-50 dark:bg-gray-700/50 text-text-gray
+           text-xs rounded-full border border-gray-200 dark:border-gray-600;
+  }
+
+  /* ─── Status badge ───────────────────────────────────────────────────── */
+  /* Colour is always provided via statusColors[project.status].            */
+  .status-badge {
+    @apply px-2 py-1 rounded-full text-xs font-medium border whitespace-nowrap flex-shrink-0;
+  }
+
+  /* ─── Modal footer action link ───────────────────────────────────────── */
+  .modal-link {
+    @apply flex items-center gap-1.5 text-xs text-text-gray
+           hover:text-dark-navy dark:hover:text-white transition-colors;
+  }
+
+}
+
+/* ─── Decorative gradient blob ────────────────────────────────────────────
+   Top-right brand energy blob. Used on home, projects, and resume pages.
+   Raw CSS used here because the gradient opacity values (12%, 8%, 6%) are
+   arbitrary and cannot be resolved by @apply before the JIT scan completes. */
+.decorative-blob {
+  pointer-events: none;
+  position: absolute;
+  top: -6rem;     /* -top-24 */
+  right: -6rem;   /* -right-24 */
+  height: 480px;
+  width: 480px;
+  border-radius: 9999px;
+  background-image: linear-gradient(
+    to bottom right,
+    rgba(255, 107, 157, 0.12),   /* primary-pink / 12% */
+    rgba(168, 85, 247, 0.08),    /* purple-400 / 8% */
+    rgba(69, 183, 209, 0.06)     /* accent-blue / 6% */
+  );
+  filter: blur(64px); /* blur-3xl */
+}
+
+/* dark:bg-white/8 override for .tech-pill — 8% opacity is non-standard in
+   Tailwind's scale and cannot be used in @apply safely. */
+.dark .tech-pill {
+  background-color: rgba(255, 255, 255, 0.08);
 }
 
 @layer utilities {
@@ -48,15 +148,78 @@
     text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
   }
 
+  /* Base glass - kept for legacy usage */
   .glass {
     backdrop-filter: blur(10px);
-    background: #fff;
+    background: rgba(255, 255, 255, 0.85);
   }
 
   .dark .glass {
-    background: #181926;
+    background: rgba(24, 25, 38, 0.85);
+  }
+
+  /* Subtle dot-grid texture for section backgrounds */
+  .bg-dot-grid {
+    background-image: radial-gradient(circle, rgba(255,107,157,0.07) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  .dark .bg-dot-grid {
+    background-image: radial-gradient(circle, rgba(255,107,157,0.05) 1px, transparent 1px);
+  }
+
+  /* Thin horizontal rule with gradient - used as section separators */
+  .rule-gradient {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(255,107,157,0.3), transparent);
   }
 }
+
+/* ─── Gallery masonry styles ─────────────────────────────────────────────── */
+
+.masonry-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.break-inside-avoid {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.gallery-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 1rem;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+.glass-tag {
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(4px);
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .masonry-container {
+    padding: 0 24px;
+  }
+}
+
+/* ─── Keyframe animations ────────────────────────────────────────────────── */
 
 @keyframes fadeInUp {
   from {
@@ -70,4 +233,21 @@
 }
 .fade-in-up {
   animation: fadeInUp 0.7s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+/* ─── Reduced motion ─────────────────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .fade-in-up {
+    animation: none;
+  }
 }

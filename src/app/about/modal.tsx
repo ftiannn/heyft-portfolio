@@ -1,4 +1,5 @@
-import { motion } from "framer-motion";
+import { Dialog, DialogPanel } from "@headlessui/react";
+import { motion, AnimatePresence } from "framer-motion";
 import React from "react";
 
 export interface ModalProps {
@@ -9,11 +10,31 @@ export interface ModalProps {
 }
 
 export const Modal: React.FC<ModalProps> = ({ isOpen, onClose, children, className = "" }) => {
-    if (!isOpen) return null;
     return (
-        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 z-50 flex items-center justify-center">
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 bg-black/60 backdrop-blur-xl" onClick={onClose} aria-hidden="true" />
-            <motion.div initial={{ opacity: 0, scale: 0.9, y: 20 }} animate={{ opacity: 1, scale: 1, y: 0 }} exit={{ opacity: 0, scale: 0.9, y: 20 }} transition={{ type: "spring", damping: 25, stiffness: 300 }} className={`relative ${className}`}>{children}</motion.div>
-        </motion.div>
+        <AnimatePresence>
+            {isOpen && (
+                <Dialog open={isOpen} onClose={onClose} className="relative z-50">
+                    <motion.div
+                        initial={{ opacity: 0 }}
+                        animate={{ opacity: 1 }}
+                        exit={{ opacity: 0 }}
+                        className="fixed inset-0 bg-black/40 backdrop-blur-sm"
+                        aria-hidden="true"
+                    />
+                    <div className="fixed inset-0 flex items-center justify-center p-4">
+                        <DialogPanel className={`relative ${className}`}>
+                            <motion.div
+                                initial={{ opacity: 0, scale: 0.9, y: 20 }}
+                                animate={{ opacity: 1, scale: 1, y: 0 }}
+                                exit={{ opacity: 0, scale: 0.9, y: 20 }}
+                                transition={{ type: "spring", damping: 25, stiffness: 300 }}
+                            >
+                                {children}
+                            </motion.div>
+                        </DialogPanel>
+                    </div>
+                </Dialog>
+            )}
+        </AnimatePresence>
     );
-}; 
+};

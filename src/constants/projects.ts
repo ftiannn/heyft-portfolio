@@ -69,6 +69,58 @@ export const projects: Project[] = [
         videoDemo: "https://docs.google.com/presentation/d/...",
     },
     {
+        id: 5,
+        title: "⚽ World Cup 2026 Simulator",
+        slug: "world-cup-2026",
+        tagline: "Interactive tournament tracker — pick your team, simulate every result",
+        description: "A team-first FIFA World Cup 2026 dashboard. Instead of read-only tables, fans pick their team and answer the question they actually care about: what needs to happen for us to go through? Live data, qualification scenarios, and a knockout bracket predictor.",
+        details: [
+            {
+                heading: "The Problem",
+                content: [
+                    "Every platform (ESPN, FIFA, Google) shows the same read-only World Cup tables. None of them let a fan explore what could still happen — 'if we win and they draw, do we qualify?'"
+                ]
+            },
+            {
+                heading: "Product Decisions",
+                content: [
+                    "Team-first: the app opens by asking you to pick your team, then becomes that team's home base — profile, next match, and an adaptive predictor.",
+                    "The predictor changes by tournament stage: group-stage scenario simulator while the group is live, a best-third-place race tracker if they finish third, and a knockout bracket simulator once they qualify.",
+                    "Encoded the new 2026 format: 48 teams, 12 groups, top 2 plus the 8 best third-placed teams advance to a Round of 32."
+                ]
+            },
+            {
+                heading: "What I Built",
+                content: [
+                    "Frontend: React 18 + Vite + TailwindCSS, no backend — all data fetching runs in the browser against the ESPN public API with a cached data layer.",
+                    "Qualification engine: custom logic for group simulation, best-third-place ranking, and an Elo-based win-probability model for the bracket.",
+                    "Full SEO/AEO: structured data (JSON-LD), Open Graph cards, sitemap, and a crawler-visible fallback so it can be cited by search and AI answer engines.",
+                    "Deployed to Vercel."
+                ]
+            }
+        ],
+        image: "/api/placeholder/600/400",
+        stack: ["React", "Vite", "TailwindCSS", "ESPN API", "Vercel"],
+        github: "https://github.com/ftiannn/worldcup",
+        demo: "https://worldcup-wc26.vercel.app",
+        category: "Featured",
+        status: "Live",
+        featured: true,
+        complexity: "Moderate",
+        impact: "Personal",
+        timeInvested: "Side project",
+        lessonsLearned: "Turning read-only data into an interactive tool is mostly a modelling problem — getting the qualification and tiebreaker rules exactly right mattered more than the UI.",
+        wouldBuildAgain: "Yes. Next step: per-team shareable predictions and push alerts for live matches.",
+        metrics: {
+            "Teams": "48 across 12 groups",
+            "Status": "Live for the tournament",
+        },
+        year: "2026",
+        teamSize: "Solo",
+        role: "Product, Design, Engineering",
+        tags: ["football", "data-viz", "simulator", "real-time", "seo"],
+    },
+    {
         id: 2,
         title: "🏋️‍♂️ Fitness Coach Portfolio",
         tagline: "Client site — conversion-focused product strategy to launch",

@@ -7,7 +7,7 @@ export const BASE_URL = 'https://www.heyft.com'
 
 export const PERSON = {
   name: 'Fang Tian Tan',
-  alternateNames: ['FT Tan', 'Tan Fang Tian'],
+  alternateNames: ['FT Tan', 'Tan Fang Tian', 'heyft'],
   jobTitle: 'Technical Product Manager',
   description: 'Technical Product Manager with a full-stack engineering background, building AI-powered enterprise products',
   location: 'Singapore',
@@ -29,7 +29,7 @@ const VERIFICATION = {
 } as const
 
 const BASE_KEYWORDS = [
-  PERSON.name, ...PERSON.alternateNames, 'technical product manager', 'product manager', 'AI product manager',
+  PERSON.name, ...PERSON.alternateNames, 'heyft.com', 'technical product manager', 'product manager', 'AI product manager',
   'enterprise SaaS', 'product strategy', '0-to-1 products', 'full-stack developer', 'react', 'next.js', 'typescript',
   'node.js', 'singapore', 'portfolio', 'RAG systems', 'AI products', 'cross-functional leadership',
   'product delivery', 'technical PM'

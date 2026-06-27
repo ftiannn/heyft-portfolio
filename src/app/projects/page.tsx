@@ -126,13 +126,16 @@ const FeaturedProjectCard = ({
         </button>
       )}
       {project.demo !== "#" && project.demo !== "" && (
-        <button
-          onClick={(e) => { e.stopPropagation(); onLinkClick(project.title, 'demo', project.demo) }}
+        <a
+          href={project.demo}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={(e) => { e.preventDefault(); e.stopPropagation(); onLinkClick(project.title, 'demo', project.demo) }}
           className="btn-secondary flex items-center gap-1.5 px-4 py-2 text-xs rounded-full"
         >
           <ExternalLink className="h-3 w-3" />
           {project.isClientWork ? "View" : "Demo"}
-        </button>
+        </a>
       )}
       {project.videoDemo && (
         <button
@@ -206,13 +209,16 @@ const PlaygroundCard = ({
         </button>
       )}
       {project.demo !== "#" && project.demo !== "" && (
-        <button
-          onClick={(e) => { e.stopPropagation(); onLinkClick(project.title, 'demo', project.demo) }}
+        <a
+          href={project.demo}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={(e) => { e.preventDefault(); e.stopPropagation(); onLinkClick(project.title, 'demo', project.demo) }}
           className="flex items-center gap-1 text-xs text-text-gray hover:text-secondary-teal transition-colors px-2 py-1 rounded-lg hover:bg-teal-50 dark:hover:bg-teal-500/10"
         >
           <ExternalLink className="h-3 w-3" />
           {project.isClientWork ? "View" : "Demo"}
-        </button>
+        </a>
       )}
       {project.videoDemo && (
         <button
